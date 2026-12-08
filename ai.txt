@@ -112,3 +112,7 @@
 - 所有图片、音频、视频素材均由 AI 依据这些提示词生成，未使用网络图片，
   不存在版权争议。
 - 页面文字在 AI 辅助润色基础上，由本人核对事实后定稿。
+--- 部署信息（已上线）---
+GitHub 仓库：https://github.com/2843567615/chinese-festivals
+GitHub Pages 在线预览：https://2843567615.github.io/chinese-festivals/
+发布分支：main，发布目录：/ (root)，构建方式：Deploy from a branch

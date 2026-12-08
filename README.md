@@ -2,6 +2,9 @@
 
 Web 前端期末考核作品。纯静态站点，使用 HTML5 + CSS3 + 原生 JavaScript 手写，未使用任何第三方前端框架。
 
+在线预览：https://2843567615.github.io/chinese-festivals/
+源码仓库：https://github.com/2843567615/chinese-festivals
+
 ## 一、目录结构
 
 ```
@@ -61,28 +64,24 @@ python -m http.server 8000
 | 页脚 | 版权声明、制作人员、联系方式四栏结构 |
 | 无空链接 | 所有链接均指向有效页面、锚点或外部地址 |
 
-## 四、部署到 GitHub Pages
+## 四、在线访问与源码
 
-1. 在 GitHub 新建仓库，仓库名建议 `chinese-festivals`（也可用 `用户名.github.io` 形式）。
-2. 在 `chinese-festivals` 文件夹内初始化并推送：
+| 项目 | 地址 |
+| --- | --- |
+| GitHub 仓库（源码） | https://github.com/2843567615/chinese-festivals |
+| GitHub Pages（在线预览） | https://2843567615.github.io/chinese-festivals/ |
+
+部署方式：仓库 **Settings → Pages → Source** 选择 `Deploy from a branch`，分支 `main`、目录 `/ (root)`。`index.html` 位于仓库根目录，推送后自动构建。
+
+本地开发：直接双击 `index.html` 即可预览，无需任何构建工具或依赖安装。
+
+更新站点的推送命令（在 `chinese-festivals` 文件夹内）：
 
 ```bash
-git init
 git add .
-git commit -m "feat: 中国传统节日文化网站"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/chinese-festivals.git
-git push -u origin main
+git commit -m "更新内容说明"
+git push
 ```
-
-3. 仓库页面 → **Settings → Pages** → Source 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)` → Save。
-4. 等待 1～2 分钟，访问地址为：
-
-```
-https://<你的用户名>.github.io/chinese-festivals/
-```
-
-> 注意：`index.html` 必须位于仓库根目录（即上传的是 `chinese-festivals` 文件夹里的内容本身，而不是外层文件夹）。
 
 ## 五、演示视频与 PPT
 
@@ -101,5 +100,5 @@ https://<你的用户名>.github.io/chinese-festivals/
 ## 六、说明
 
 - 全部图片、音频、视频均由 AI 依据 `ai.txt` 中的提示词生成，为原创素材，可直接提交。
-- 页脚中的邮箱、电话、GitHub 链接为占位信息，提交前请替换为你本人的真实信息。
+- 页脚联系方式为作者本人信息（邮箱 `2843567615@qq.com`），源码与在线预览链接已指向真实仓库。
 - 留言表单不连接后台，数据保存在浏览器 localStorage 中，适合纯静态演示。
